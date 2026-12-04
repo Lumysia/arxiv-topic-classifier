@@ -194,7 +194,7 @@ def _quarantine_invalid_owned_file(path: Path) -> Path:
 
 
 def _import_kagglehub() -> KaggleDownloader:
-    import kagglehub  # type: ignore[import-untyped]
+    import kagglehub  # type: ignore
 
     return cast(KaggleDownloader, kagglehub)
 
