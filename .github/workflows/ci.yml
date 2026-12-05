@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
+        with:
+          lfs: true
       - uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
